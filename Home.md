@@ -1,4 +1,4 @@
-# 🌸 Welcome to Kuroibara Wiki
+# <img src="frontend/app/public/assets/logo/logo.png" alt="Kuroibara Logo" width="32" height="32"> Welcome to Kuroibara Wiki
 
 **Kuroibara (Black Rose)** is a modern, full-featured web application for manga, manhua, and manhwa enthusiasts. This wiki provides comprehensive user guides, tutorials, and community resources.
 
